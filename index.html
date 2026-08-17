@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Portafolio de Sebastian Lopez, estudiante de Ingeniería de Sistemas e Informática y desarrollador web.">
+  <title>Sebastian Lopez | Desarrollador Web</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+  <main>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        Sebastian <span>Lopez</span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-label="Abrir menú" aria-expanded="false"
+        aria-controls="navbar">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar" id="navbar" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+      </nav>
+
+      <a class="outline-button header-cta" href="#contacto">
+        Contáctame
+      </a>
+    </header>
+
+    <section class="hero section-shell" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="status-dot"></span>
+          Disponible para nuevos proyectos
+        </p>
+
+        <h1>
+          Hola, soy <span>Sebastian</span>.
+          <br>
+          Desarrollo soluciones web.
+        </h1>
+
+        <p class="hero-description">
+          Estudiante de Ingeniería de Sistemas e Informática enfocado en crear
+          aplicaciones claras, funcionales y conectadas a soluciones backend.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-button" href="#proyectos">
+            Ver mis proyectos <span aria-hidden="true">↗</span>
+          </a>
+          <a class="text-link" href="#sobre-mi">
+            Conocer más <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-metrics" aria-label="Resumen profesional">
+          <div>
+            <strong>01</strong>
+            <span>proyecto publicado</span>
+          </div>
+          <div>
+            <strong>VII</strong>
+            <span>ciclo universitario</span>
+          </div>
+          <div>
+            <strong>100%</strong>
+            <span>ganas de aprender</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Vista de tecnologías de desarrollo">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="code-card">
+          <div class="window-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+            <small>portfolio.java</small>
+          </div>
+
+          <pre aria-label="Fragmento de código decorativo"><code><span class="code-muted">01</span> <span class="code-purple">public class</span> <span class="code-green">Sebastian</span> {
+<span class="code-muted">02</span>   String enfoque = <span class="code-yellow">"Desarrollo Web"</span>;
+<span class="code-muted">03</span>   String[] stack = {
+<span class="code-muted">04</span>     <span class="code-yellow">"Java"</span>, <span class="code-yellow">"Spring Boot"</span>,
+<span class="code-muted">05</span>     <span class="code-yellow">"MySQL"</span>, <span class="code-yellow">"JavaScript"</span>
+<span class="code-muted">06</span>   };
+<span class="code-muted">07</span>
+<span class="code-muted">08</span>   <span class="code-purple">boolean</span> construir() {
+<span class="code-muted">09</span>     <span class="code-purple">return</span> <span class="code-green">true</span>;
+<span class="code-muted">10</span>   }
+<span class="code-muted">11</span> }</code></pre>
+        </div>
+
+        <div class="floating-chip chip-java">JAVA</div>
+        <div class="floating-chip chip-web">WEB</div>
+        <div class="floating-chip chip-db">DB</div>
+      </div>
+    </section>
+
+    <section class="about section-shell content-section" id="sobre-mi">
+      <div class="section-heading">
+        <p class="section-kicker">01 / Sobre mí</p>
+        <h2>Construyo ideas que funcionan.</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="profile-card">
+          <div class="profile-mark" aria-hidden="true">
+            <span>SL</span>
+          </div>
+          <div class="profile-card-copy">
+            <p>Ingeniería de Sistemas e Informática</p>
+            <strong>VII ciclo</strong>
+            <span>Lima, Perú</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <p class="lead">
+            Soy Sebastian Lopez, estudiante de Ingeniería de Sistemas e
+            Informática con interés en el desarrollo web y la creación de
+            sistemas que resuelvan problemas reales.
+          </p>
+
+          <p>
+            Me gusta trabajar desde la idea y el modelado hasta la interfaz,
+            la API y la base de datos. En cada proyecto busco mantener una
+            estructura clara, una experiencia fácil de usar y un resultado
+            que se pueda demostrar.
+          </p>
+
+          <div class="about-details">
+            <div>
+              <span>Enfoque</span>
+              <strong>Desarrollo Full Stack</strong>
+            </div>
+            <div>
+              <span>Especialidad</span>
+              <strong>Aplicaciones web</strong>
+            </div>
+            <div>
+              <span>Actualmente</span>
+              <strong>Aprendiendo y construyendo</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills content-section" id="habilidades">
+      <div class="section-shell">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="section-kicker">02 / Habilidades</p>
+            <h2>Mi caja de herramientas.</h2>
+          </div>
+          <p>
+            Tecnologías y métodos que utilizo para convertir requerimientos
+            en productos funcionales.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <div class="skill-icon">&lt;/&gt;</div>
+            <h3>Frontend</h3>
+            <p>
+              Interfaces responsive, accesibles y enfocadas en la experiencia
+              del usuario.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologías frontend">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Bootstrap</li>
+            </ul>
+          </article>
+
+          <article class="skill-card featured">
+            <span class="skill-number">02</span>
+            <div class="skill-icon">{ }</div>
+            <h3>Backend</h3>
+            <p>
+              APIs REST organizadas por capas, seguridad y conexión con bases
+              de datos.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologías backend">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>JPA</li>
+              <li>REST API</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <div class="skill-icon">DB</div>
+            <h3>Datos</h3>
+            <p>
+              Modelado, consultas y persistencia de información para
+              aplicaciones web.
+            </p>
+            <ul class="tag-list" aria-label="Tecnologías de datos">
+              <li>MySQL</li>
+              <li>Workbench</li>
+              <li>SQL</li>
+              <li>JPA</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">04</span>
+            <div class="skill-icon">↻</div>
+            <h3>Gestión y calidad</h3>
+            <p>
+              Organización del trabajo, pruebas de funcionalidades y mejora
+              continua.
+            </p>
+            <ul class="tag-list" aria-label="Métodos y herramientas">
+              <li>Scrum</li>
+              <li>PMI</li>
+              <li>Git</li>
+              <li>Thunder Client</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section-shell content-section" id="proyectos">
+      <div class="section-heading split-heading">
+        <div>
+          <p class="section-kicker">03 / Proyectos</p>
+          <h2>Trabajo seleccionado.</h2>
+        </div>
+        <p>
+          Proyecto seleccionado que demuestra mi avance en desarrollo
+          frontend, diseño responsive y experiencia de usuario.
+        </p>
+      </div>
+
+      <div class="projects-list">
+        <article class="project-card project-featured">
+
+          <div class="project-visual barrio21-visual">
+
+            <div class="browser-mock barrio21-mock">
+
+              <div class="browser-top">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+
+              <div class="shop-nav barrio21-nav">
+
+                <b>
+                  BARRIO<span>21</span>
+                </b>
+
+                <small>
+                  INICIO&nbsp;&nbsp;
+                  TIENDA&nbsp;&nbsp;
+                  SNEAKERS&nbsp;&nbsp;
+                  OFERTAS
+                </small>
+
+              </div>
+
+              <div class="shop-hero barrio21-hero">
+
+                <p>NUEVA COLECCIÓN · 2026</p>
+
+                <strong>
+                  ROMPE<br>
+                  LAS REGLAS.
+                </strong>
+
+                <span>VER COLECCIÓN</span>
+
+              </div>
+
+              <div class="product-row barrio21-products">
+                <i></i>
+                <i></i>
+                <i></i>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="project-copy">
+
+            <div class="project-meta">
+              <span>Frontend e-commerce</span>
+              <span>2026</span>
+            </div>
+
+            <h3>BARRIO21 E&#8209;commerce</h3>
+
+            <p>
+              Tienda virtual de streetwear y sneakers con 24 productos,
+              búsqueda, filtros, favoritos, detalle por producto, selección
+              de talla, carrito lateral y proceso de checkout demostrativo.
+            </p>
+
+            <ul class="project-tech">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>localStorage</li>
+            </ul>
+
+            <details>
+
+              <summary>
+                Ver funciones principales <span>+</span>
+              </summary>
+
+              <ul>
+                <li>
+                  Catálogo dinámico con búsqueda, filtros y ordenamiento.
+                </li>
+
+                <li>
+                  Carrito persistente con modificación de cantidades.
+                </li>
+
+                <li>
+                  Checkout responsive y confirmación de pedido.
+                </li>
+              </ul>
+
+            </details>
+
+            <div class="project-links">
+
+              <a href="https://sebastian-lopez-dev.github.io/barrio21-ecommerce/" target="_blank"
+                rel="noopener noreferrer">
+                Ver proyecto ↗
+              </a>
+
+              <a href="https://github.com/sebastian-lopez-dev/barrio21-ecommerce" target="_blank"
+                rel="noopener noreferrer">
+                Ver código
+              </a>
+
+            </div>
+
+          </div>
+
+        </article>
+
+      </div>
+    </section>
+
+    <section class="contact content-section" id="contacto">
+      <div class="section-shell contact-grid">
+
+        <div class="contact-copy">
+          <p class="section-kicker">04 / Contacto</p>
+
+          <h2>
+            ¿Tienes una oportunidad?<br>
+            <span>Conversemos.</span>
+          </h2>
+
+          <p>
+            Estoy disponible para prácticas profesionales, proyectos y
+            oportunidades donde pueda seguir aprendiendo y aportando.
+          </p>
+
+          <div class="contact-facts">
+            <div>
+              <span>Ubicación</span>
+              <strong>Lima, Perú</strong>
+            </div>
+
+            <div>
+              <span>Disponibilidad</span>
+              <strong>Abierto a oportunidades</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-panel contact-links">
+
+          <p class="contact-links-title">
+            Puedes contactarme mediante:
+          </p>
+
+          <a class="contact-link" href="mailto:slopezcutipa.dev@gmail.com">
+            <span>
+              <small>Correo profesional</small>
+              <strong>slopezcutipa.dev@gmail.com</strong>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
+          <a class="contact-link" href="https://github.com/sebastian-lopez-dev" target="_blank"
+            rel="noopener noreferrer">
+            <span>
+              <small>GitHub</small>
+              <strong>sebastian-lopez-dev</strong>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
+          <a class="contact-link" href="https://www.linkedin.com/in/sebastian-lopez-cutipa" target="_blank"
+            rel="noopener noreferrer">
+            <span>
+              <small>LinkedIn</small>
+              <strong>Sebastian Lopez Cutipa</strong>
+            </span>
+
+            <b aria-hidden="true">↗</b>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="section-shell footer-inner">
+        <a class="brand" href="#inicio">
+          Sebastian <span>Lopez</span>
+        </a>
+        <p>Diseñado y desarrollado con dedicación.</p>
+        <a class="back-to-top" href="#inicio" aria-label="Volver al inicio">
+          ↑
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
