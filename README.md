@@ -16,14 +16,10 @@ Soy estudiante de VII ciclo con interés en el desarrollo web, backend y bases d
 * MySQL
 * Git y GitHub
 
-## Proyecto destacado
+## Mi Portafolio Web
 
-### BARRIO21 E-commerce
-
-Tienda virtual responsive de streetwear y sneakers con 24 productos, búsqueda, filtros, favoritos, detalle de productos, selección de talla, carrito persistente y checkout demostrativo.
-
-* [Ver demostración](https://sebastian-lopez-dev.github.io/barrio21-ecommerce/)
-* [Ver código](https://github.com/sebastian-lopez-dev/barrio21-ecommerce)
+Puedes ver mi portafolio interactivo y mis proyectos completos aquí: 
+[Sebastian Lopez | Desarrollador Web](https://sebastian-lopez-dev.github.io/)
 
 ## Contacto
 
